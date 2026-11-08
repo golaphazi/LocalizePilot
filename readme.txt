@@ -1,6 +1,6 @@
 === LocalizePilot – AI Translation & Multilingual SEO ===
 Contributors: golammostafa95
-Tags: ai translation, multilingual, translate wordpress, deepl, woocommerce translation
+Tags: translation, multilingual, ai translation, deepl, woocommerce translation
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
@@ -8,13 +8,22 @@ Stable tag: 1.0.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Translate WordPress pages, posts & WooCommerce with DeepSeek, OpenAI, Google & more. Full support for Gutenberg, Elementor, Bricks & multilingual SEO.
+AI-powered WordPress translation with DeepL, Google, OpenAI & more. Gutenberg, Elementor, Bricks, WooCommerce & multilingual SEO.
 
 == Description ==
 
 AI multilingual WordPress translation plugin. Auto-translate posts, pages, WooCommerce; edit per-language content, images, and URLs. SEO-ready with hreflang.
 
 [LocalizePilot](https://localizepilot.com/) is a powerful multilingual WordPress translation plugin designed to automatically translate posts, pages, and WooCommerce products while managing each language version directly inside WordPress.
+
+**At a glance:**
+
+* Choose from 11 translation and AI providers, including DeepL, Google Cloud Translation, OpenAI, and Anthropic Claude.
+* Every automatic translation stays fully editable in Gutenberg, Elementor, or Bricks — no separate translation interface to learn.
+* Clean language-prefixed URLs (`/de/`, `/fr/`, `/ar/`) with automatic hreflang and canonical tags for multilingual SEO.
+* Language-specific featured images, banners, and media, not just translated text.
+* One-click migration from WPML and Polylang, including builder pages, without calling a translation provider.
+* Built-in multilingual analytics, translation cache, and a configurable daily translation limit — no third-party add-ons required.
 
 [youtube https://www.youtube.com/watch?v=Bt-qGxbeO5I]
 
@@ -40,6 +49,7 @@ LocalizePilot supports multiple translation and AI providers:
 
 * TranslateX
 * Google Cloud Translation
+* DeepL
 * OpenAI
 * Google Gemini
 * Anthropic Claude
@@ -236,7 +246,7 @@ This allows multilingual WordPress sites to provide appropriate language directi
 
 * Automatic WordPress translation
 * AI translation with multiple providers
-* TranslateX and Google Cloud Translation support
+* TranslateX, Google Cloud Translation, and DeepL support
 * OpenAI, Gemini, Claude, Kimi, DeepSeek, Mistral, Grok, and OpenRouter support
 * AI translation style and instruction controls
 * Optional fallback translation provider
@@ -393,8 +403,8 @@ Review important legal, medical, financial, product, technical, and marketing co
 
 == Screenshots ==
 
-1. LocalizePilot Dashboard – Configure AI Translation Providers like DeepSeek, OpenAI, and Gemini.
-2. Choose from translation and AI providers including TranslateX, Google Cloud Translation, OpenAI, Gemini, Claude, Kimi, DeepSeek, Mistral, Grok, and OpenRouter.
+1. LocalizePilot Dashboard – Configure translation and AI providers like DeepL, DeepSeek, OpenAI, and Gemini.
+2. Choose from translation and AI providers including TranslateX, Google Cloud Translation, DeepL, OpenAI, Gemini, Claude, Kimi, DeepSeek, Mistral, Grok, and OpenRouter.
 3. Configure available languages and preview same-page language-prefixed URLs.
 4. Manage translation rules and Gutenberg workflow statuses including Automatic, Edited, Reviewed, and Needs Update.
 5. Edit translated WordPress content and language-specific images or media in Gutenberg.
@@ -421,6 +431,12 @@ Each provider controls its own billing, retention, model training, quotas, regio
 * Documentation: https://cloud.google.com/translate/docs
 * Terms: https://cloud.google.com/terms
 * Privacy: https://policies.google.com/privacy
+
+= DeepL =
+
+* Documentation: https://developers.deepl.com/docs
+* Terms: https://www.deepl.com/en/pro-license
+* Privacy: https://www.deepl.com/en/privacy
 
 = OpenAI =
 
