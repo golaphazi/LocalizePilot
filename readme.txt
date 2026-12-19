@@ -8,415 +8,122 @@ Stable tag: 1.0.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-AI-powered WordPress translation with DeepL, Google, OpenAI & more. Gutenberg, Elementor, Bricks, WooCommerce & multilingual SEO.
+Translate WordPress posts, pages and WooCommerce products with AI. Edit each language in Gutenberg, Elementor or Bricks and add a language switcher.
 
 == Description ==
 
-AI multilingual WordPress translation plugin. Auto-translate posts, pages, WooCommerce; edit per-language content, images, and URLs. SEO-ready with hreflang.
-
-[LocalizePilot](https://localizepilot.com/) is a powerful multilingual WordPress translation plugin designed to automatically translate posts, pages, and WooCommerce products while managing each language version directly inside WordPress.
-
-**At a glance:**
-
-* Choose from 11 translation and AI providers, including DeepL, Google Cloud Translation, OpenAI, and Anthropic Claude.
-* Every automatic translation stays fully editable in Gutenberg, Elementor, or Bricks — no separate translation interface to learn.
-* Clean language-prefixed URLs (`/de/`, `/fr/`, `/ar/`) with automatic hreflang and canonical tags for multilingual SEO.
-* Language-specific featured images, banners, and media, not just translated text.
-* One-click migration from WPML and Polylang, including builder pages, without calling a translation provider.
-* Built-in multilingual analytics, translation cache, and a configurable daily translation limit — no third-party add-ons required.
+[LocalizePilot](https://localizepilot.com/) is a WordPress translation plugin for multilingual websites and WooCommerce stores. Generate a translation, open it in the editor you already use, and refine the wording for your audience. Each language version stays linked to the source so you can see which translations need attention after an update.
 
 [youtube https://www.youtube.com/watch?v=Bt-qGxbeO5I]
 
-Choose a translation or AI provider, generate a language version, and edit the translated content directly in Gutenberg, Elementor, Bricks. Review and customize text, blocks, links, images, featured media, and other supported content without changing the original page.
+= Edit translations in Gutenberg, Elementor and Bricks =
 
-LocalizePilot goes beyond basic automatic translation. Each language can have its own editable content, featured image, Gutenberg media, URL, translation status, and frontend language experience while remaining connected to the original WordPress post or page.
+In the WordPress block editor, you can rewrite headings, change button links and choose different images for each language. For example, a French tutorial can show screenshots of the French dashboard while the English page keeps its original images.
 
-Use different banners, hero images, screenshots, product graphics, and CTA images for different languages, not just different translated text.
+For pages built with Elementor or Bricks, LocalizePilot copies the layout and translates supported text such as headings, captions and accordion items. Open the translated page in the same builder to adjust the wording or layout.
 
-Translated content uses language-prefixed URLs such as:
+Track progress with four translation statuses. **Automatic** identifies generated translations, **Edited** marks manual changes, and **Reviewed** records approval. When the original changes, **Needs Update** helps you find translations to check again.
 
-`/de/example-page/`
+= Automatic translation with DeepL, Google and AI providers =
 
-`/fr/example-page/`
+Choose from TranslateX, Google Cloud Translation, DeepL, OpenAI, Google Gemini, Anthropic Claude, Kimi, DeepSeek, Mistral AI, Grok and OpenRouter.
 
-`/ar/example-page/`
-
-Visitors can switch between equivalent language versions, while supported internal links can retain the selected language as they continue browsing.
-
-= Automatic AI Translation =
-
-LocalizePilot supports multiple translation and AI providers:
-
-* TranslateX
-* Google Cloud Translation
-* DeepL
-* OpenAI
-* Google Gemini
-* Anthropic Claude
-* Kimi
-* DeepSeek
-* Mistral AI
-* Grok
-* OpenRouter
-
-Administrators can configure the selected provider, test the connection, set an optional fallback provider, and control daily automatic translation usage.
-
-For supported AI providers, LocalizePilot includes controls for translation style, temperature, maximum output tokens, and custom translation instructions.
-
-Automatic and AI-generated translations remain editable after generation.
+Test the connection, set a daily translation limit and choose an optional fallback provider. With supported AI providers, you can also give translation instructions, such as asking the model to keep product names in the original language.
 
 [youtube https://www.youtube.com/watch?v=5IazRrtuqpA]
 
-= Edit Translations in Gutenberg Block Editor =
+= Multilingual SEO and language URLs =
 
-Each translated post or page can be opened and edited directly in the WordPress Gutenberg block editor, Elementor, Bricks Builder.
+* Give each language its own URL, such as `/de/shop/` and `/fr/shop/`.
+* Help search engines discover alternate language versions with automatic `hreflang` tags and an `x-default` link to the source language.
+* Adjust canonical URLs for translated pages, including those managed by Yoast SEO and Rank Math.
+* Translate supported meta descriptions, image alt text and accessibility labels.
+* Keep visitors in their chosen language when they follow supported internal links.
 
-Editors can customize:
+= Add a language switcher =
 
-* Titles and excerpts
-* Headings and paragraphs
-* Gutenberg blocks
-* Buttons and links
-* Images and media
-* Featured images
+Insert the LocalizePilot Language Switcher block, enable the automatic header switcher or use the `[localizepilot_switcher]` shortcode. Visitors can switch from `/de/shop/` to `/fr/shop/` and stay on the shop page.
 
-Each language version can be adjusted independently without changing the original WordPress content.
-
-= Language-Specific Images & Media =
-
-LocalizePilot lets different language versions use different featured images and Gutenberg media.
-
-You can customize visual content by language, including:
-
-* Promotional banners
-* Hero images
-* Product graphics
-* Screenshots
-* CTA graphics
-* Instructional images
-* Other Gutenberg media
-
-For example, an English page can use one promotional banner while German, French, or Arabic versions use their own localized graphics.
-
-This allows you to localize both translated content and visual experiences for different audiences.
-
-= Built-in Multilingual SEO =
-
-LocalizePilot is built for search engine optimization out of the box:
-
-* **SEO-Friendly URLs:** Creates clean language sub-directories (e.g., `/de/`, `/fr/`, `/ar/`).
-* **Automatic Hreflang Tags:** Tells Google and search engines which language version to index.
-* **Canonical URL Support:** Prevents duplicate content issues across translated pages.
-* **Meta & Alt Text Translation:** Translates SEO titles, meta descriptions, image alt texts, and ARIA labels.
-* **Localized Internal Links:** Keeps visitors and search crawlers inside the active language path.
-
-= Translation Workflow & Rules =
-
-LocalizePilot provides four translation statuses:
-
-* **Automatic** – generated by the selected provider
-* **Edited** – manually changed in Gutenberg, Elementor, Bricks
-* **Reviewed** – checked and approved
-* **Needs Update** – the source post or page changed after translation
-
-Translation rules can also:
-
-* Translate supported attributes such as alt text, titles, placeholders, ARIA labels, and supported SEO descriptions
-* Keep supported internal links inside the selected language
-* Detect source-content changes
-* Refresh translated content when the source changes
-* Use stale translated cache when a translation provider is temporarily unavailable
-
-These tools help editors manage automatic translations without losing control over reviewed or manually customized content.
-
-= Language Switcher & Multilingual URLs =
-
-LocalizePilot includes multiple ways to display a multilingual language switcher.
-
-Use the shortcode:
-
-`[localizepilot_switcher]`
-
-or add the LocalizePilot Language Switcher Gutenberg block.
-
-An advanced shortcode example is:
+For a centered row of language names written in their own languages, use:
 
 `[localizepilot_switcher style="inline" labels="native" alignment="center"]`
 
-Switcher options can include:
+= Monitor translation usage and traffic =
 
-* Dropdown layout
-* Inline layout
-* Native language names
-* English language names
-* Language codes
-* Alignment
-* Additional CSS classes
-
-An optional automatic header language switcher is also available.
-
-LocalizePilot uses language-prefixed URLs while preserving the current page path when switching languages.
-
-For example:
-
-`/de/blog/example-post/`
-
-can switch directly to:
-
-`/fr/blog/example-post/`
-
-Supported internal links can also preserve the selected language while visitors browse the website.
-
-For example:
-
-`/about/`
-
-can become:
-
-`/de/about/`
-
-for a visitor browsing the German version.
-
-External links are not changed.
-
-= Translation Cache & Performance =
-
-LocalizePilot includes built-in cache management for translated WordPress content.
-
-Available functionality includes:
-
-* HTML translated-page cache
-* Gutenberg, Elementor, Bricks translation snapshots
-* WordPress object cache
-* Configurable cache lifetime
-* Cache directory and writable-status information
-* Rendered-page cache history
-* Gutenberg, Elementor, Bricks snapshot history
-* Expired-cache cleanup
-* Rendered-cache clearing
-* Snapshot clearing
-* Individual cache deletion
-* Cache size information
-
-Cache history can display information such as:
-
-* Page URL
-* Cache type
-* Language
-* Translation provider or status
-* Visitor activity
-* Updated time
-* File size
-
-Clearing generated cache files does not remove manually edited translations stored in WordPress.
-
-When stale-cache fallback is enabled, LocalizePilot can serve an existing translated version when the selected translation provider is temporarily unavailable.
-
-= Multilingual Analytics =
-
-LocalizePilot includes optional first-party analytics for understanding visitor activity across language pages.
-
-Reports can include:
-
-* Unique visitors
-* Page views
-* Repeat visits
-* Language pages
-* Languages viewed
-* Daily visitor trends
-* Daily page-view trends
-* Per-language page reports
-* Language filtering
-* Date-range filtering
-* Specific URL filtering
-
-Analytics retention can be configured by the administrator.
-
-The same visitor can be counted once for a specific language page in unique visitor reports while repeat visits remain available as page-view events.
-
-Raw visitor IP addresses and raw user-agent values are not stored.
-
-= RTL Language Support =
-
-LocalizePilot supports right-to-left language configurations for languages such as Arabic.
-
-This allows multilingual WordPress sites to provide appropriate language direction for RTL content.
-
-= Key Features =
-
-* Automatic WordPress translation
-* AI translation with multiple providers
-* TranslateX, Google Cloud Translation, and DeepL support
-* OpenAI, Gemini, Claude, Kimi, DeepSeek, Mistral, Grok, and OpenRouter support
-* AI translation style and instruction controls
-* Optional fallback translation provider
-* Configurable daily automatic translation limit
-* Gutenberg-editable translations
-* Elementor-editable translations
-* Bricks-editable translations
-* Language-specific featured images
-* Language-specific Gutenberg media
-* Different banners, screenshots, hero images, and CTA graphics by language
-* Automatic, Edited, Reviewed, and Needs Update workflow statuses
-* Source-content change detection
-* Translation of supported attributes
-* Language-prefixed URLs
-* Same-page language switching
-* Localized internal links
-* Language switcher shortcode
-* Gutenberg language switcher block
-* Optional automatic header language switcher
-* RTL language support
-* Persistent Gutenberg, Elementor, Bricks Builder translation snapshots
-* Rendered-page HTML cache
-* WordPress object-cache support
-* Cache management and history
-* Stale-cache fallback
-* First-party multilingual analytics
-* Unique visitor and repeat page-view reporting
-* Language, date, and URL analytics filters
+LocalizePilot reuses cached translations to reduce repeat requests. Optional first-party analytics show page views, unique visitors and repeat visits. Filter by language, date or URL to see which translated pages people read.
 
 == Installation ==
 
-1. Upload the plugin ZIP through Plugins > Add New > Upload Plugin.
-2. Activate LocalizePilot.
-3. Open LocalizePilot from the WordPress admin menu.
-4. Select the languages visitors should be able to access.
-5. Choose a translation or AI provider and enter the required API key.
-6. Test the selected provider.
-7. Review translation, fallback, cache, analytics, and language-switcher settings.
-8. Enable LocalizePilot and save the settings.
-9. Edit a WordPress post or page and create its language versions.
-10. Review or customize each translation in Gutenberg, Elementor, Bricks Builder.
+1. In WordPress, go to Plugins > Add New and search for LocalizePilot, or upload the plugin ZIP using Upload Plugin.
+2. Install and activate LocalizePilot.
+3. Open LocalizePilot in the admin menu and choose your target languages.
+4. Select a translation provider, enter its API key and test the connection.
+5. Review the translation rules and daily limit, enable LocalizePilot and save your settings.
+6. Open a post or page, create a translation and review it in your editor.
+7. Add a language switcher and check the translated page on your site.
 
-Pretty permalinks should be enabled for language-prefixed URLs.
-
-If a translated language URL returns a 404, open Settings > Permalinks and click Save Changes.
+Use pretty permalinks for language-prefixed URLs.
 
 == Frequently Asked Questions ==
 
-= Can LocalizePilot translate WordPress automatically? =
+= Do I need an API key for automatic translation? =
 
-Yes. LocalizePilot can generate automatic translations using the translation or AI provider selected and configured by the site administrator.
+Yes. Enter the key for your chosen provider. LocalizePilot supports both DeepL API Free and DeepL API Pro keys. Each service sets its own prices and quotas. Review the provider details under External services before translating content.
 
-= Which translation and AI providers are supported? =
+= Can I translate WooCommerce products? =
 
-LocalizePilot supports TranslateX, Google Cloud Translation, DeepL, OpenAI, Google Gemini, Anthropic Claude, Kimi, DeepSeek, Mistral AI, Grok, and OpenRouter.
+Yes. With WooCommerce active, include products in your translation settings. LocalizePilot excludes common cart, checkout and account pages from automatic full-page translation.
 
-Each provider requires its own configuration and may have separate pricing, quotas, terms, availability, and privacy practices.
+= Can I import existing translations from WPML or Polylang? =
 
-= Can I edit automatic or AI translations in Gutenberg? =
+Yes. The migration tool imports existing translations, including supported Elementor and Bricks pages, without sending them to a translation provider.
 
-Yes. Each translated post or page can be opened directly in Gutenberg.
+= Should I review AI translations before publishing? =
 
-You can change text, blocks, links, images, featured media, and other supported content independently for each language.
+Yes. Check names, prices, technical terms and links. You can correct the translated version without changing the original.
 
-= Can each language have different images and media? =
+= Why does a translated URL return a 404 error? =
 
-Yes.
+Check that the language is enabled and that your site uses pretty permalinks. Go to Settings > Permalinks and click Save Changes to refresh the WordPress rewrite rules.
 
-Each translated language version can use its own featured image and Gutenberg media.
+= Does LocalizePilot support right-to-left languages? =
 
-This means English, German, French, Arabic, or other language versions can use different banners, hero images, screenshots, product graphics, CTA images, and other supported visual content.
+Yes. You can configure right-to-left languages such as Arabic. Check your theme and page layouts in each language.
 
-= Does LocalizePilot include a language switcher? =
+= What happens if my translation provider is unavailable? =
 
-Yes.
+If you configure a fallback provider, LocalizePilot can retry a failed request with that service. If you enable stale-cache fallback, the plugin can also display a previously cached translation while the service is unavailable.
 
-Use the `[localizepilot_switcher]` shortcode, the LocalizePilot Language Switcher Gutenberg block, or the optional automatic header language switcher.
+= Will clearing the cache delete my edits? =
 
-= Does switching languages keep visitors on the same page? =
+No. WordPress stores your saved corrections separately from generated page caches and block editor snapshots.
 
-Yes. LocalizePilot is designed to switch between equivalent language versions while preserving the current post or page path.
+= Can logged-in visitors see translated pages? =
 
-For example:
+Yes. LocalizePilot translates eligible pages in memory for logged-in visitors and keeps their personalized HTML out of the shared page cache. It skips the admin bar and excludes password-protected content and non-GET requests from automatic full-page translation.
 
-`/de/blog/example-post/`
+= How are unique visitors counted? =
 
-can switch to:
-
-`/fr/blog/example-post/`
-
-instead of sending the visitor back to the homepage.
-
-= Does LocalizePilot localize internal links? =
-
-Yes.
-
-Supported internal links can inherit the selected language so visitors remain inside the active language path as they continue browsing.
-
-External links are not changed.
-
-= What happens when the original content changes? =
-
-Connected translations can be marked **Needs Update**, helping editors identify language versions that should be reviewed again.
-
-= What happens if my translation provider is temporarily unavailable? =
-
-When stale-cache fallback is enabled, LocalizePilot can serve an existing translated cache entry instead of requiring a new provider response.
-
-= Does LocalizePilot include multilingual analytics? =
-
-Yes.
-
-Optional first-party analytics can report unique visitors, page views, repeat visits, language activity, and page-level performance.
-
-Reports can be filtered by language, date range, and specific URL.
-
-= Will clearing the cache delete my translation edits? =
-
-No.
-
-Manual corrections are stored in WordPress. Gutenberg snapshots and rendered-page HTML caches are generated files and can be recreated.
-
-= Does LocalizePilot support RTL languages? =
-
-Yes.
-
-LocalizePilot supports right-to-left language configurations for languages such as Arabic.
-
-= Does the plugin translate pages for logged-in visitors? =
-
-Yes. Normal frontend posts, pages, archives, menus, headers, and footers can be translated for both logged-in and logged-out visitors.
-
-Logged-in responses are translated in memory and are not saved to the shared full-page HTML cache. The WordPress admin bar is excluded from translation.
-
-When a logged-in editor opens or saves a translated public page, LocalizePilot queues a cookie-free visit to warm the anonymous rendered-page cache. Unchanged translated strings are reused from the protected LocalizePilot cache, avoiding a second provider request while keeping personalized HTML out of shared cache.
-
-For privacy and security, password-protected content, non-GET requests, and common WooCommerce cart, checkout, and account pages remain excluded from automatic full-page API translation.
-
-= How are analytics visitors counted? =
-
-When analytics is enabled, LocalizePilot stores each eligible page visit as an event.
-
-Unique visitor reports count the same one-way visitor identifier once for each page and language combination, while Page Views includes repeat visits.
-
-Raw IP addresses are not stored.
-
-= Are automatic or AI translations guaranteed to be accurate? =
-
-No.
-
-Machine and AI translations can contain errors or wording that does not fit the intended context.
-
-Review important legal, medical, financial, product, technical, and marketing content before publishing.
+With analytics enabled, each visitor identifier counts once per page and language combination. Page views include repeat visits. See Privacy and data removal for cookie and storage details.
 
 == Screenshots ==
 
-1. LocalizePilot Dashboard – Configure translation and AI providers like DeepL, DeepSeek, OpenAI, and Gemini.
-2. Choose from translation and AI providers including TranslateX, Google Cloud Translation, DeepL, OpenAI, Gemini, Claude, Kimi, DeepSeek, Mistral, Grok, and OpenRouter.
-3. Configure available languages and preview same-page language-prefixed URLs.
-4. Manage translation rules and Gutenberg workflow statuses including Automatic, Edited, Reviewed, and Needs Update.
-5. Edit translated WordPress content and language-specific images or media in Gutenberg.
-6. Configure the LocalizePilot language switcher with shortcode, Gutenberg block, and frontend display options.
-7. Configure HTML page caching, Gutenberg translation snapshots, WordPress object cache, and cache lifetime.
-8. Review generated cache history by page, language, provider, visitor activity, update time, and file size.
-9. View first-party multilingual analytics for unique visitors, page views, languages, and language pages.
-10. Filter multilingual analytics by language, date range, or specific URL and review visitor activity over time.
+1. LocalizePilot dashboard and translation provider settings.
+2. Provider selection and API key configuration.
+3. Language selection with a preview of translated URLs.
+4. Translation rules and review statuses.
+5. Editing translated text and images in the WordPress block editor.
+6. Language switcher layouts and display options.
+7. Cache settings for translated pages and block editor snapshots.
+8. Cache history by page, language, provider and file size.
+9. Visitor and page view reports by language.
+10. Traffic trends filtered by date, language and URL.
 
 == External services ==
 
-LocalizePilot uses only the provider selected and configured by a WordPress administrator. When a translation is generated, tested, refreshed, or required for a frontend page, including a normal page viewed by a logged-in visitor, the plugin may send titles, excerpts, block text, visible page text, supported attributes, source and target language codes, model settings, and custom translation instructions to that provider. The configured API key is sent only to the selected provider.
+LocalizePilot sends translation requests to the provider configured by the site administrator. If you enable a fallback provider, that service may also receive content when the primary request fails. Each provider receives its own configured API key.
+
+Requests can occur when you test a connection, generate or refresh a translation, or load a page that needs translation, including a page viewed by a logged-in visitor. Requests may include titles, excerpts, block text, visible page text, supported attributes, language codes, model settings and custom instructions.
 
 Each provider controls its own billing, retention, model training, quotas, regional availability, terms, and privacy practices. Review the selected provider's policies before sending personal or sensitive content.
 
